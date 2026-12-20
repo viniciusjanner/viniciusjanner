@@ -5,17 +5,17 @@
 
 <h3>Vinicius Janner - Desenvolvedor Android</h3>
 
-Desenvolvimento de aplicativos Android utilizando as linguagens Java e Kotlin.
+Sou Desenvolvedor Android desde 2014, tenho sólida experiência no desenvolvimento mobile nativo utilizando Java e Kotlin.
 
-Trabalhando nos setores de Varejo, Gestão de Frotas e Mobilidade, Financeiro e Bancário.
+Hoje atuo em projetos modernos com milhões de usuários ativos no setor financeiro e bancário.
 
-Utilizando Padrões de Arquitetura, Clean Architecture, Design Patterns e princípios SOLID.
+Desenvolvi domínio de arquiteturas modernas como MVVM, MVI e Clean Architecture, bibliotecas Android Jetpack, padrões de projetos, reatividade, injeção de dependência, persistência de dados, integrações com APIs e serviços na nuvem.
 
-Juntamente com Injeção de Dependência, API REST, Coroutines e Flow.
+Tudo isso aliado boas práticas de programação e controle de versão com Git e GitFlow.
 
-Sempre atuando em ambiente ágil com equipes multidisciplinares.
+Mantenho o aprendizado constante sobre desenvolvimento Android, lendo artigos, fazendo cursos, participando de comunidades e compartilhando conteúdos nas redes sociais.
 
-Realizando integração e entrega contínuas (CI/CD).
+Fique à vontade para me enviar mensagem, se conectar, compartilhar conteúdos, experiencias e desafios de desenvolvimento mobile.
 
 # Contatos
 <a href="https://www.linkedin.com/in/viniciusjanner/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/><a/>
