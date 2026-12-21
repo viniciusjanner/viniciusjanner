@@ -15,24 +15,6 @@ Entre minhas principais contribuições profissionais estão a modularização d
 
 Tenho especial interesse em arquitetura mobile, qualidade de software, evolução de aplicações legadas e desenvolvimento de soluções escaláveis e de fácil manutenção.
 
-Principais competências técnicas
-
-• Kotlin, Java e Android SDK
-
-• Jetpack Compose e Android Jetpack
-
-• Clean Architecture, MVI, MVVM e MVP
-
-• Kotlin Coroutines, Flow e RxJava
-
-• Dagger, Hilt e Koin
-
-• Retrofit, REST APIs e Firebase
-
-• JUnit, MockK, Mockito e Robolectric
-
-• Modularização, Design Systems e CI/CD
-
 Mantenho uma rotina de aprendizado contínuo, acompanhando a evolução do ecossistema Android e compartilhando conhecimentos com a comunidade de desenvolvimento.
 
 # Contatos
