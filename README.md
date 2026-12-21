@@ -1,5 +1,5 @@
 # Seja muito bem-vindo(a) ao meu perfil!!!
-<img align="center" alt="wallpaper" src="https://github.com/viniciusjanner/viniciusjanner/raw/main/capa_v1.png"/>
+<img align="center" alt="wallpaper" src="https://github.com/viniciusjanner/viniciusjanner/raw/main/capa_v2.png"/>
 
 # Sobre mim
 
