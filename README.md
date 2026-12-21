@@ -3,19 +3,37 @@
 
 # Sobre mim
 
-<h3>Vinicius Janner - Desenvolvedor Android</h3>
+Desenvolvedor Android Sênior com experiência desde 2014 em aplicações Android nativas, especializado em Kotlin, Jetpack Compose e arquitetura de software, com forte atuação no setor financeiro e bancário.
 
-Sou Desenvolvedor Android desde 2014, tenho sólida experiência no desenvolvimento mobile nativo utilizando Java e Kotlin.
+Trabalhei no desenvolvimento e na evolução de aplicativos utilizados por milhões de pessoas no Brasil e na América Latina, com forte atuação no setor financeiro, bancos digitais e carteiras digitais.
 
-Hoje atuo em projetos modernos com milhões de usuários ativos no setor financeiro e bancário.
+Atualmente, na Foursys, participo da construção do novo aplicativo Android do Banco Bradesco, utilizando Kotlin, Jetpack Compose, MVI e Clean Architecture.
 
-Desenvolvi domínio de arquiteturas modernas como MVVM, MVI e Clean Architecture, bibliotecas Android Jetpack, padrões de projetos, reatividade, injeção de dependência, persistência de dados, integrações com APIs e serviços na nuvem.
+Minha experiência inclui projetos financeiros como Banco Bradesco, Banco Next, Banco Superdigital, carteiras digitais na Ticket Log e mobilidade na PRODESP.
 
-Tudo isso aliado boas práticas de programação e controle de versão com Git e GitFlow.
+Entre minhas principais contribuições profissionais estão a modularização de funcionalidades, a adoção de Jetpack Compose, a implementação de Design Systems, o desenvolvimento de testes automatizados e a integração com plataformas e serviços externos.
 
-Mantenho o aprendizado constante sobre desenvolvimento Android, lendo artigos, fazendo cursos, participando de comunidades e compartilhando conteúdos nas redes sociais.
+Tenho especial interesse em arquitetura mobile, qualidade de software, evolução de aplicações legadas e desenvolvimento de soluções escaláveis e de fácil manutenção.
 
-Fique à vontade para me enviar mensagem, se conectar, compartilhar conteúdos, experiencias e desafios de desenvolvimento mobile.
+Principais competências técnicas
+
+• Kotlin, Java e Android SDK
+
+• Jetpack Compose e Android Jetpack
+
+• Clean Architecture, MVI, MVVM e MVP
+
+• Kotlin Coroutines, Flow e RxJava
+
+• Dagger, Hilt e Koin
+
+• Retrofit, REST APIs e Firebase
+
+• JUnit, MockK, Mockito e Robolectric
+
+• Modularização, Design Systems e CI/CD
+
+Mantenho uma rotina de aprendizado contínuo, acompanhando a evolução do ecossistema Android e compartilhando conhecimentos com a comunidade de desenvolvimento.
 
 # Contatos
 <a href="https://www.linkedin.com/in/viniciusjanner/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/><a/>
